@@ -47,5 +47,40 @@
     "user": "D2",
     "expires": "never",
     "activated_at": "2026-10-31T01:53:57.9900266Z"
+  },
+  "BabyAlto420": {
+    "hwid": "",
+    "status": "active",
+    "user": "BabyAlto420",
+    "expires": "never",
+    "activated_at": ""
+  },
+  "BABYALTO420": {
+    "hwid": "",
+    "status": "active",
+    "user": "BabyAlto420",
+    "expires": "never",
+    "activated_at": ""
+  },
+  "babyalto420": {
+    "hwid": "",
+    "status": "active",
+    "user": "BabyAlto420",
+    "expires": "never",
+    "activated_at": ""
+  },
+  "BabyAlto420-1234": {
+    "hwid": "",
+    "status": "active",
+    "user": "BabyAlto420",
+    "expires": "never",
+    "activated_at": ""
+  },
+  "BABYALTO420-1234": {
+    "hwid": "",
+    "status": "active",
+    "user": "BabyAlto420",
+    "expires": "never",
+    "activated_at": ""
   }
 }
