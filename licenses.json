@@ -1,10 +1,10 @@
 {
   "LUCOS-TEST-KEY-2026": {
-    "hwid": "",
+    "hwid": "118e2746efd91a75e0c0d6d47d74750a56b8795fbfafa8a1c66638a713474c04",
     "status": "active",
     "user": "JJEXU Admin",
     "expires": "never",
-    "activated_at": ""
+    "activated_at": "2026-11-30"
   },
   "killakam-1234": {
     "hwid": "7697f5db-3b02-480f-9e7d-973f0e3375eb",
